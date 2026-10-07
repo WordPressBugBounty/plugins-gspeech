@@ -1979,15 +1979,29 @@ defined('ABSPATH') or die("No direct access");
 
 				<div class="opts_title">Aliases</div>
 
+				<div class="gsp_aliases_editor">
 				<div class="opts_block_label title_holder_vertical">
-					<span>Aliases</span>
+					<label for="ss_w_aliases"><?php esc_html_e('Aliases', 'gspeech'); ?></label>
 					<span class="questions_icon">
 						<img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/info.svg" />
 					</span>
 					<span class="gs_title_vertical"><span class="title_v_subtitle">Aliases:</span> Create text aliases.<br />Insert one alias per row!<br /><br />For example you need AI to be read as Artificial Intelligence. Just add the line:<br /><span class="gsp_title_sub_code">ai:artificial intelligence</span></span>
 					<div class="ss_locked_icon ss_locked_icon_inner"><img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/lock.svg" /></div>
 				</div>
-				<textarea class="opts_input ss_commercial_switcher" id="ss_w_aliases" style="height: 250px;"></textarea>
+                    <p class="gsp_aliases_help" id="ss_w_aliases_intro"><?php esc_html_e('Fine-tune how brand names, acronyms, and unfamiliar words are spoken. Your website’s visible text stays unchanged. Enter one rule per line.', 'gspeech'); ?></p>
+                    <textarea class="opts_input ss_commercial_switcher" id="ss_w_aliases" aria-describedby="ss_w_aliases_intro ss_w_aliases_help"></textarea>
+                    <div class="gsp_aliases_help" id="ss_w_aliases_help">
+                        <dl class="gsp_aliases_examples">
+                            <dt><?php esc_html_e('All languages', 'gspeech'); ?></dt>
+                            <dd><code>GSpeech:Gee Speech</code></dd>
+                            <dt><?php esc_html_e('One language', 'gspeech'); ?></dt>
+                            <dd><code>AI:Artificial Intelligence:en</code></dd>
+                            <dt><?php esc_html_e('One locale', 'gspeech'); ?></dt>
+                            <dd><code>Generation Z:Generation Zed:en-GB</code></dd>
+                        </dl>
+                        <p><?php esc_html_e('Use a language code such as en for all English variants, or a locale such as en-GB for British English only. Save your changes, then listen with your selected voice to check the pronunciation.', 'gspeech'); ?></p>
+                    </div>
+                </div>
 			</div>
 
 			<div class="ss_options_group_1 ss_buttons_holder">

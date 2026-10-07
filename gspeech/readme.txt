@@ -5,7 +5,7 @@ Tags: accessibility, text to speech, speech, tts, text to audio
 Requires at least: 3.5
 Requires PHP: 7.2
 Tested up to: 7.1
-Stable tag: 3.23.0
+Stable tag: 3.23.1
 Author URI: https://gspeech.io
 License: GPLv3 ONLY
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -16,11 +16,11 @@ Free WordPress text to speech audio player for accessibility. Add audio to posts
 
 ### WordPress Text to Speech for Accessibility with OpenAI and Gemini Voices
 
-[GSpeech](https://gspeech.io/text-to-speech-wordpress-tts-plugin) is a __WordPress text-to-speech plugin and audio player__ with __ultra-realistic OpenAI and Gemini AI voices__ on paid AI plans. Improve accessibility by letting visitors listen to posts, pages, WooCommerce product descriptions, or selected passages through customizable audio players.
+[GSpeech](https://gspeech.io/text-to-speech-wordpress-tts-plugin) is a __WordPress text-to-speech plugin and audio player__ with __ultra-realistic OpenAI and Gemini AI voices__ on paid AI plans. It can automatically add a customizable WordPress audio player to your website, improving accessibility by letting visitors listen to natural-sounding __text-to-audio narration__ of posts, pages, WooCommerce product descriptions, or selected passages.
 
-One managed cloud platform brings together __300+ AI voices across 98 languages__, voice selection, audio players, __real-time audio translation__, and audio storage. __No API keys required__: GSpeech manages the provider connections and billing through the GSpeech Cloud Console.
+The GSpeech plugin acts as a __lightweight WordPress text-to-speech bridge__ to the GSpeech Cloud, bringing together __300+ AI voices across 98 languages__, voice selection, audio players, and __real-time audio translation in 98 languages__. Voice synthesis, audio storage, smart caching, and playback delivery run in the cloud instead of on your WordPress server, helping your site stay fast while visitors listen to your content. __No API keys required__: GSpeech manages provider connections and billing through the GSpeech Cloud Console, with __transparent all-in-one pricing__.
 
-Voice options include __OpenAI TTS__, __Gemini Pro TTS__, __Gemini Flash TTS__, and Google Cloud voice families such as Chirp 3 HD, Neural2, Polyglot, and WaveNet. __Voice Vibes__ offers 100+ expressive styles; controls and language availability vary by model. The free WordPress cloud plan uses machine voices in 68 languages.
+Voice options include __[OpenAI TTS](https://openai.com)__, __Gemini Pro TTS__, __Gemini Flash TTS__, and __[Google Cloud Text-to-Speech](https://cloud.google.com/text-to-speech)__ voice families such as Chirp 3 HD, Neural2, Polyglot, and WaveNet. The __Voice Vibes system__ offers __100+ ready-made expressive voice styles__, each customizable; controls and language availability vary by model. The free WordPress cloud plan uses machine voices in 68 languages.
 
 ### 🔗 WordPress Text to Speech Plugin Setup & Useful Links
 
@@ -31,13 +31,13 @@ Voice options include __OpenAI TTS__, __Gemini Pro TTS__, __Gemini Flash TTS__, 
 GSpeech combines simple setup with a powerful cloud audio platform built for publishers, businesses, and content creators.
 
 * ✅ __Add Text to Speech to Your Website__ - Convert WordPress posts, pages, WooCommerce content, and selected text into natural-sounding audio.
-* ✅ __Ultra-Realistic AI Voice Narration__ (paid AI plans) - Choose OpenAI, Gemini, and Google Cloud voices from the unified voice library, with expressive styles and no provider API key setup.
+* ✅ __Unified AI Voice Engine__ (commercial plans) - Access __300+ voices in 98 languages__ powered by Google Cloud Text-to-Speech, OpenAI, Gemini, Chirp3 HD, Neural2, Polyglot, and WaveNet through one GSpeech platform, without managing separate provider accounts or API keys.
 * ✅ __GSpeech Cloud Console__ - Manage multiple websites, voices, audio players, translations, analytics, and generated audio files from one unified cloud dashboard.
 * ✅ __Real-Time Audio Translation__ (commercial plans) - Translate website content and selected text into listenable audio using any GSpeech player, including Read Highlighted Text, even on single-language websites.
 * ✅ __Multiple Customizable Audio Players__ - Choose from Full Page, Button, Circle, Floating, Context, and Read Highlighted Text (RHT) players for different layouts and listening experiences.
 * ✅ __First-Listen Cloud Generation__ - Audio is generated in the GSpeech Cloud when a visitor first requests playback, then securely stored and intelligently cached for future plays without repeated synthesis or additional WordPress server load.
 * ✅ __Back-Catalog Cloud Generation__ - Posts from past years generate on first listen. You do not pre-generate the entire archive or spend characters on unread old articles.
-* ✅ __Secure Cloud Storage - Generate Once, Keep and Play__ - Audio is generated once and securely stored in the GSpeech Cloud. Previously generated files are not deleted when your plan changes and remain available in your dashboard for playback and download.
+* ✅ __Secure Cloud Storage - Generate Once, Keep and Play__ - Audio is generated once and securely stored in the GSpeech Cloud. __Canceling your plan does not delete your audio library.__ Existing files remain available in your dashboard for playback and download.
 * ✅ __One-Click Activation__ - Activate the __GSpeech Cloud Console__ from WordPress Admin and start generating audio in minutes.
 * ✅ __Cloud Processing, No Server Load__ - Voice synthesis, audio storage, smart caching, and playback delivery are handled in the GSpeech Cloud, keeping your WordPress hosting fast and lightweight.
 * ✅ __No API Keys Required__ - Use cloud text-to-speech voices without managing Google, OpenAI, Gemini, or other external API accounts.
@@ -46,13 +46,15 @@ GSpeech combines simple setup with a powerful cloud audio platform built for pub
 * ✅ __Multilingual Audio__ (commercial plans) - Automatically adapt audio to the active website language and let visitors listen in 98 languages, making GSpeech ideal for multilingual WordPress websites.
 * ✅ __Voice Prompts & Emotions__ (commercial plans) - Use custom prompts, voice instructions, emotions, and styles to control narration tone, delivery, and brand voice.
 
-Trusted by thousands of websites, GSpeech processes over __200 million characters per month__, is __rated ⭐4.8/5 on WordPress.org__, and has __220+ five-star reviews__ across WordPress.org, Joomla, AppSumo, and Trustpilot.
+Trusted by thousands of websites, GSpeech processes over __200 million characters per month__, is __rated ⭐4.8/5 on WordPress.org__, and has __220+ five-star reviews__ across [WordPress.org](https://wordpress.org/support/plugin/gspeech/reviews/), [Joomla (JED)](https://extensions.joomla.org/extension/gspeech/), [AppSumo](https://appsumo.com/products/gspeech/#reviews), and [Trustpilot](https://www.trustpilot.com/review/gspeech.io).
 
 Since 2012, GSpeech has pioneered WordPress text-to-speech innovations now widely adopted across the industry, starting with __Listen to Selected Text__, which evolved into today’s __Read Highlighted Text (RHT) Player__.
 
-In 2023, GSpeech was the first WordPress text-to-speech platform to introduce __First-Listen Cloud Generation__ with the __GSpeech Cloud Console__. Unread articles do not consume generation characters. Similar first-listen patterns have since become common.
+In 2023, GSpeech pioneered __First-Listen Cloud Generation__ for WordPress with the __GSpeech Cloud Console__. Unread articles do not consume generation characters. Similar first-listen patterns have since become common.
 
-__First-Listen Cloud Generation__ creates audio when a visitor requests playback, including for posts from past years. Unread articles do not consume generation credits. Stored audio can be replayed without another generation charge and remains available when your plan changes.
+Unlike many text-to-speech plugins that rely on limited browser voices or require users to configure and pay for external API keys, GSpeech provides a cloud-powered WordPress text-to-speech platform with simple setup, __transparent all-in-one pricing, included generation credits__, and no API key management. Audio is generated using advanced cloud voices, optimized through the GSpeech cloud infrastructure, and cached for fast playback across browsers and devices. GSpeech can also generate audio for very long articles, supporting content with __up to 7 hours of playback per article__.
+
+The __[GSpeech Cloud Console](https://gspeech.io/dashboard)__ lets users generate and manage __WordPress text-to-speech audio__ directly from the WordPress admin panel.
 
 The same GSpeech engine can also be integrated into __Shopify, Wix, Joomla, and custom HTML websites__, enabling publishers to add text-to-speech audio across multiple platforms.
 
@@ -64,7 +66,7 @@ For current OpenAI and Gemini voice samples, use the [Live AI Voice Demo](https:
 
 ### 🎬 GSpeech – Full Text-to-Speech Platform Overview
 
-The voice and settings selected in this video are one example of the available narration options.
+Listen to our AI voices in the [Live AI Voice Demo](https://gspeech.io/).
 
 [youtube https://www.youtube.com/watch?v=VHOU6aIHqUc]
 
@@ -88,7 +90,7 @@ GSpeech helps different types of websites turn written content into engaging aud
 ### 👉 Text to Speech by GSpeech – Core Plugin Features
 
 * ✅ __Easy Setup & One-Click Activation__: Activate the __GSpeech Cloud Console__ from WP Admin and add audio to posts, pages, custom post types, and WooCommerce content without server configuration.
-* ✅ __98 Languages & Cloud Voices__: Generate natural-sounding speech through GSpeech-managed cloud engines. Voice and language availability varies by plan (Free and Personal machine: 68 languages; paid AI plans: 300+ voices in 98 languages), with no external API keys required.
+* ✅ __98 Languages & Cloud Voices__: Generate natural-sounding speech through GSpeech-managed cloud engines. Voice and language availability varies by plan (Free machine voices: 68 languages; Personal and higher: 300+ AI voices in 98 languages), with no external API keys required.
 * ✅ __Cloud Processing, Smart Caching & Sync__: Voice generation, storage, and delivery run in the GSpeech Cloud, keeping WordPress fast and lightweight. Audio is generated once, played unlimited times, and automatically regenerated when content changes.
 * ✅ __Multiple Audio Players__: Use Full Page, Button, Circle, Floating, Context, and Read Highlighted Text (RHT) players for different layouts and listening experiences.
 * ✅ __Read Highlighted Text (RHT)__: The modern evolution of GSpeech’s original __Listen to Selected Text__ feature, introduced in 2012. Visitors can select any passage and listen instantly - [Demo](https://gspeech.io/blog/gspeech-read-highlighted-text-player).
@@ -118,7 +120,7 @@ The plugin works with most WordPress themes and hosting environments without req
 
 ### 🌍 Supported Languages – WordPress Text to Speech in 98 Languages
 
-GSpeech supports **98 languages** for text-to-speech generation, serving global audiences on both single-language and multilingual WordPress websites. Free and Personal machine plans include 68 languages. Personal 100K AI and above include 98 languages.
+GSpeech supports **98 languages** for text-to-speech generation on single-language and multilingual WordPress websites. Free machine voices cover 68 languages. Personal includes __100K AI + 1M machine credits monthly__, with AI voices in 98 languages.
 
 Some of the most popular supported languages include:
 
@@ -179,16 +181,16 @@ The commercial version of the plugin provides advanced capabilities, premium AI 
 
 ### 🌟 GSpeech Text-to-Speech – Commercial Features
 
-* ✅ __Premium AI Voice Library__: Choose from the OpenAI, Gemini, and Google Cloud voice families described above. The combined library covers 300+ voices across 98 languages, with model-dependent controls and language availability. [Hear the AI voices](https://gspeech.io/).
-* ✅ __Real-Time Audio Translation__: Let visitors choose their listening language for full content or selected text, even on single-language websites. The original page can stay in English while the player delivers translated audio. See the language list in the [FAQ](https://wordpress.org/plugins/gspeech/#%F0%9F%91%89%20which%20languages%20are%20supported%3F).
-* ✅ __Multilingual Mode__: For websites with translated pages, automatically detects the active website language and generates speech with the appropriate voice. Works with GTranslate, WPML, Polylang, and TranslatePress.
+* ✅ __Unified AI Voice Engine__: Access __300+ voices__ in __98 languages__ through one GSpeech platform. Choose from premium AI voices powered by __OpenAI__, __Google Cloud Text-to-Speech__, __Gemini AI voice models__, __Chirp3 HD__, __Neural2__, __Polyglot__, and __WaveNet__ without managing separate provider accounts or API keys. Control speed, pitch, and voice style to match your content. [See demo](https://gspeech.io) (AI voices marked with a star).
+* ✅ __Real-Time Audio Translation__: Translate website content instantly into supported languages and let visitors listen using any GSpeech player, including selected text with the Read Highlighted Text feature. See the language list in the [FAQ](https://wordpress.org/plugins/gspeech/#%F0%9F%91%89%20which%20languages%20are%20supported%3F).
+* ✅ __Multilingual Mode__: Automatically detects the active website language and generates speech with the appropriate voice. Perfect for multilingual WordPress websites using GTranslate, WPML, Polylang or TranslatePress.
 * ✅ __Custom Voice Prompts, Instructions and Emotions__: Use custom prompts, voice instructions, expressive styles, and emotional delivery to control tone, mood, narration style, and brand voice.
-* ✅ __Voice Vibes__: Choose from 100+ expressive voice styles, including emotional, warm, confident, calm, whisper, narrator, and branded voice directions.
-* ✅ __Voice Tuning__: Adjust speaking __pitch__ (±20 semitones) and __speed__ (up to 4× faster or slower) where supported by the selected voice family.
+* ✅ __Voice Vibes__: Choose from 100+ expressive voice styles, including emotional, warm, confident, calm, whisper, narrator, and branded voice directions. Edit any preset to create __custom Voice Vibes__.
+* ✅ __Voice Tuning__: Adjust speaking __pitch__ (±20 semitones) and __speed__ (up to 4× faster or slower).
 * ✅ __Smart Pronunciation Aliases__: Language- and locale-based spoken replacements for brands, acronyms, and names. Visible copy stays unchanged. [Learn more](https://gspeech.io/blog/language-based-pronunciation-aliases).
 * ✅ __Advanced Player Features__: Includes real-time captions, a sticky context player, voice selection, and real-time audio translation directly from the player.
 * ✅ __GTranslate Compatibility__: Works seamlessly with the [GTranslate](https://wordpress.org/plugins/gtranslate/) multilingual plugin.
-* ✅ __Simple Pricing, No API Keys Required__: AI plans cover provider access, cloud storage, and playback delivery. Premium models may use more credits per character. Required TTS and translation API access is included on supported plans; no separate provider accounts or API bills are required.
+* ✅ __Simple Pricing, No API Keys Required__: Access premium OpenAI, Google Cloud, and Gemini AI voices with one straightforward GSpeech plan. No separate API accounts, usage tracking, or external billing required.
 * ✅ __RHT Advanced Views__: Access __RHT Player View 2 and View 3__ with translation and text panels. [See demo](https://gspeech.io/blog/gspeech-read-highlighted-text-player).
 * ✅ __Download Audio__: Allow visitors to download audio files (.mp3) directly from the player.
 * ✅ __Seamless Updates__: Cloud-based SaaS architecture - no manual updates required.
@@ -244,9 +246,11 @@ __GSpeech 2.X legacy features:__
 == Frequently Asked Questions ==
 
 = 👉 What is GSpeech? =
-GSpeech is a WordPress text-to-speech plugin that adds audio players to posts, pages, WooCommerce products, and selected text. Paid AI plans include ultra-realistic voices from OpenAI, Gemini, and Google Cloud. Voice generation, storage, caching, analytics, and audio delivery run in the GSpeech Cloud, with no external API keys required.
+GSpeech is a WordPress text-to-speech plugin and a __lightweight WordPress text-to-speech bridge__ that connects your website to the GSpeech Cloud. It converts website content into natural-sounding audio while handling voice generation, storage, smart caching, __real-time audio translation__, analytics, and playback delivery outside your WordPress hosting environment. Paid AI plans include ultra-realistic voices from OpenAI, Gemini, and Google Cloud.
 
-GSpeech was founded in 2012. The GSpeech Cloud Console, introduced in 2023, brings voice selection, customizable players, generated audio files, translation, and analytics into the WordPress admin panel.
+It is a __unified audio platform__ for publishers, bloggers, businesses, WooCommerce stores, and multilingual websites that want to turn written content into listenable multilingual audio without managing external API keys.
+
+GSpeech was founded in 2012. In 2023, we introduced the powerful [GSpeech Cloud Console](https://gspeech.io/dashboard), featuring premium AI voices (paid AI plans), multiple player types, real-time audio translation, downloadable audio files, detailed analytics, and full integration with the __WordPress Admin Panel__.
 
 = 👉 Does GSpeech support OpenAI and Gemini voices in WordPress? =
 Yes. GSpeech paid AI plans include __OpenAI TTS__, __Gemini Pro TTS__, and __Gemini Flash TTS__, alongside __Google Cloud Text-to-Speech__ voice families. Select your voice in the GSpeech Cloud Console and use it to narrate WordPress content. The combined AI library includes 300+ voices across 98 languages; language and control availability vary by model.
@@ -254,22 +258,30 @@ Yes. GSpeech paid AI plans include __OpenAI TTS__, __Gemini Pro TTS__, and __Gem
 Listen to the [current AI voice demo](https://gspeech.io/) to compare voices using your own text.
 
 = 👉 Are OpenAI and Gemini voices included in the free plan? =
-No. The free WordPress cloud plan uses machine voices in 68 languages. OpenAI, Gemini, and the premium Google Cloud AI voice library require a paid AI plan. Personal with AI voices and higher AI plans provide access to the unified AI voice library; Personal machine mode uses a different voice library. See [current plans](https://gspeech.io/#pricing) for included credits and features.
+No. The free WordPress cloud plan uses machine voices in 68 languages. OpenAI, Gemini, and the premium Google Cloud AI voice library require a paid AI plan. Personal includes __100K AI + 1M machine credits per month__. Higher plans also include both AI and machine credits. See [current plans](https://gspeech.io/pricing) for included credits and features.
+
+= 👉 How does GSpeech pricing work? =
+GSpeech AI plans combine OpenAI, Gemini, and Google Cloud voices with __included generation credits__, cloud storage, caching, audio players, __real-time audio translation__ (on eligible plans), and support. Credit usage depends on text length and the selected voice's [published multiplier](https://gspeech.io/blog/how-gspeech-pricing-works#credits). The credit multiplier is displayed for each voice during voice selection. Generating or regenerating audio uses credits; __replaying stored audio does not__. No separate provider accounts, API keys, or provider bills are required. Features and allowances depend on your plan. See [current plans and pricing](https://gspeech.io/pricing).
+
+= 👉 Can I buy additional generation credits? =
+Yes. Buy [additional credit packs](https://gspeech.io/credit-packs) directly online with one-time or monthly billing. Each pack includes separate AI and machine credit balances. Packs add credits without changing your website plan or unlocking features outside that plan. AI voices in website players require Personal or higher.
 
 = 👉 Do I need my own OpenAI, Gemini, or Google Cloud API key? =
 No. GSpeech manages the provider connections and billing. AI plans include generation credits, so you do not need separate OpenAI or Google Cloud developer accounts, API keys, or TTS invoices. Premium models may use more credits per character. Replaying a stored audio file does not use new generation credits.
 
 = 👉 Can I control the emotion and style of AI narration? =
-Yes. Supported AI voices offer custom voice prompts, instructions, and __Voice Vibes__ with 100+ expressive styles, including warm, calm, confident, narrator, and whisper. These controls guide delivery and tone; available settings depend on the selected voice model. Voice Vibes are styles, not additional voice IDs.
+Yes. Supported AI voices offer custom voice prompts and instructions. The __Voice Vibes system__ includes __100+ ready-made expressive voice styles__, including warm, calm, confident, narrator, and whisper. Every preset is editable: customize any style to create __custom Voice Vibes__ for your content, tone, and brand voice. These controls guide delivery; available settings depend on the selected voice model. Voice Vibes are styles, not additional voice IDs.
 
 = 👉 Can visitors listen in other languages if my website is only in English? =
-Yes. Real-time audio translation lets visitors listen to an English article or selected passage in another language, even on a single-language website. The original page stays in English; separate translated pages and a website translation plugin are not required. Choose the listening languages and voices in the Translation tab of your website or player settings. This requires a paid plan that includes audio translation. [Learn about selected-text translation](https://gspeech.io/docs/use-rht-translation).
+Yes. GSpeech offers __real-time audio translation in 98 languages__, so visitors can listen to an English article or selected passage in another language, even on a single-language website. The original page stays in English; separate translated pages and a website translation plugin are not required. Choose the listening languages and voices in the Translation tab of your website or player settings. This requires a paid plan that includes audio translation. [Learn about selected-text translation](https://gspeech.io/docs/use-rht-translation).
 
 = 👉 Which languages are supported? =
 GSpeech supports a wide range of languages including __Afrikaans, Albanian, Arabic, Armenian (AI plans), Belarusian (AI plans), Basque (AI plans), Bengali, Bosnian, Bulgarian, Catalan, Cantonese, Chinese (Simplified), Chinese (Traditional), Croatian, Czech, Danish, Dutch, English (Australia, UK, India, US), Estonian, Filipino, Finnish, French (Canada, France), Galician (AI plans), German, Greek, Gujarati, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Italian, Japanese, Javanese, Kannada, Kazakh (AI plans), Khmer, Korean, Latin, Latvian, Lithuanian (AI plans), Macedonian (AI plans), Malay, Malayalam, Marathi, Maori (AI plans), Myanmar, Nepali, Norwegian, Persian (AI plans), Polish, Portuguese (Brazil, Portugal), Punjabi (Gurmukhi), Punjabi (Shahmukhi – AI plans), Romanian, Russian, Serbian, Sinhala, Slovak, Slovenian (AI plans), Spanish (Spain, US), Sundanese, Swahili, Swedish, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Vietnamese, Yue Chinese (AI plans), Welsh__.
 
 = 👉 What is the best WordPress plugin for text to speech? =
-GSpeech is one of the best WordPress text-to-speech plugins for website owners who want natural-sounding audio without slowing down their WordPress server. GSpeech combines ultra-realistic OpenAI and Gemini narration on paid AI plans with Google Cloud voice options, customizable WordPress audio players, cloud generation, and no API key setup. Use the [live AI voice demo](https://gspeech.io/) to evaluate the voices with your own content.
+GSpeech is one of the best WordPress text-to-speech plugins for website owners who want natural-sounding audio without slowing down their WordPress server. It works as a lightweight bridge to the GSpeech Cloud, with cloud audio generation, smart caching, no API key setup, multilingual audio, modern players, and accessibility-focused features.
+
+GSpeech combines ultra-realistic OpenAI and Gemini narration on paid AI plans with Google Cloud voice options, customizable WordPress audio players, cloud generation, and no API key setup. Use the [live AI voice demo](https://gspeech.io/) to evaluate the voices with your own content.
 
 It is especially useful for publishers, blogs, WooCommerce stores, long-form content, and multilingual WordPress websites that want to add audio versions of their content quickly.
 
@@ -287,12 +299,17 @@ Yes. The GSpeech 2.X version (__included in the same package__) provides unlimit
 
 For GSpeech 3.X you receive __50,000 characters per month__ for free. Characters are counted only when audio is generated. Once created, audio files are stored in the cloud and can be played __unlimited times__.
 
-= 👉 What happens to my generated audio if my plan changes? =
-__Your generated audio stays available.__ GSpeech does not delete previously generated audio files when your plan changes, including a change to the Free plan.
+= 👉 Will I lose my audio library if I cancel or change my plan? =
+__No. Canceling or downgrading your plan does not delete your audio library.__ Previously generated audio remains securely stored in the GSpeech Cloud, including after a change to the Free plan.
 
-Your audio remains securely stored in the GSpeech Cloud and available in your dashboard for playback and download. You can download your generated .mp3 files from the dashboard at any time.
+You can play and download your existing .mp3 files from the dashboard at any time.
 
 Already generated audio stays playable and is not billed again. Access to voices, new audio generation, automatic regeneration, translation, and other features may vary depending on your current plan.
+
+= 👉 What happens if I run out of generation credits? =
+__Your existing audio stays available and playable.__ Running out of credits does not delete your audio library, and replaying stored files uses no new generation credits.
+
+If your AI credits run out, new audio can continue using machine voices while machine credits remain. To generate more AI audio, buy [additional credit packs](https://gspeech.io/credit-packs) or wait for your monthly credits to renew. New audio generation and regeneration require sufficient credits and a plan that supports the selected voice.
 
 = 👉 Can GSpeech generate audio for old WordPress posts? =
 Yes. __Back-Catalog Cloud Generation__ covers posts from past years the same way as new ones. Audio is generated in the GSpeech Cloud when a visitor first requests playback, so you do not pre-generate the entire archive or spend characters on old articles nobody listens to.
@@ -316,8 +333,8 @@ __Shortcodes:__
 To edit player settings:  
 Go to __WP-Admin → GSpeech → Cloud Console → Widgets__.
 
-To automatically add players on multiple pages:  
-Publish the __Multi-Page Widget__ inside the Widgets section.
+To control where players appear automatically:  
+Edit the __Multi-Page Widget__ in the Widgets section. The widget is enabled by default.
 
 You can also [contact us](https://gspeech.io/contact-us) and we will help configure it for your website.
 
@@ -326,14 +343,18 @@ The __RHT Player__ improves accessibility by allowing visitors to listen to any 
 
 It activates automatically when the plugin and __Cloud Console__ are enabled.
 
-Configuration:  
+__Player settings:__  
 Go to __WP-Admin → GSpeech → Cloud Console → Widgets → RHT Player__.
 
-Available views:
-• __View 1__ – Circle player with timeline, volume, and speed controls  
-• __View 2 & 3__ (commercial plans) – include translation and text panels
+__Available views:__
 
-See the [Screenshots Section](https://wordpress.org/plugins/gspeech/#screenshots) for examples.
+* __View 1__ – Compact circle player with timeline, volume, and speed controls.
+* __View 2__ (commercial plans) – Expanded player with text and language panels.
+* __View 3__ (commercial plans) – Expanded player with text and translation panels for listening to selected text in another language.
+
+__Try the player:__ [RHT Player demo](https://gspeech.io/blog/gspeech-read-highlighted-text-player) – select a sentence or paragraph on the page to hear it read aloud.
+
+See the [Screenshots Section](https://wordpress.org/plugins/gspeech/#screenshots) for more examples.
 
 = 👉 Can I customize how GSpeech pronounces brand names and technical terms? =
 Yes. GSpeech commercial plans include __Smart Pronunciation Aliases__, allowing you to customize how brand names, acronyms, personal names, abbreviations, and technical terminology are spoken.
@@ -393,6 +414,10 @@ No. All required __TTS and translation API keys__ are included in GSpeech commer
 12. Cloud Console – Manage voices, widgets, and audio settings from WordPress Admin.
 
 == Changelog ==
+
+= V 3.23.1 - 07/10/2026 =
+* Fixed Aliases and other commercial text fields remaining read-only after switching to an active paid plan.
+* Added pronunciation alias instructions and examples for all languages, individual languages, and specific locales in website and widget settings.
 
 = V 3.23.0 - 03/10/2026 =
 * Updated the plugin description to highlight the audio player and existing OpenAI, Gemini, and Google Cloud AI voices.

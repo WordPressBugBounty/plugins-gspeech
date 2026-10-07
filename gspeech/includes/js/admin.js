@@ -2020,6 +2020,8 @@ window.gspeechDash = function(options) {
 
                 var plan_val = $target.data('val');
 
+                $(".ss_commercial_switcher.opts_input").prop("readOnly", plan_val == 0).toggleClass("ss_disabled", plan_val == 0);
+
                 if(plan_val == 0) {
 
                     $("#wbs_voice").find(".ss_voice_type_1").addClass("ss_disabled");
@@ -6416,12 +6418,13 @@ window.gspeechDash = function(options) {
         if(ss_website_plan == 0)
             $(".gsp_left_m_c_active .ss_premium_feature_li").addClass("ss_disabled");
 
+        $(".ss_commercial_switcher.opts_input").prop("readOnly", ss_website_plan == 0).toggleClass("ss_disabled", ss_website_plan == 0);
+
         if(ss_website_plan == 0) {
             
             $(".ss_commercial_switcher").removeClass("gs_mono_switcher_button_on").addClass("ss_disabled");
             $(".ss_commercial_switcher").find(".gs_mono_checkbox").prop("checked",false);
 
-            $(".ss_commercial_switcher.opts_input").attr("readonly", true);
         }
 
         // set widget title
@@ -8716,12 +8719,13 @@ window.gspeechDash = function(options) {
         if(website_aliases != "")
             $("#ss_aliases").val(website_aliases);
 
+        $(".ss_commercial_switcher.opts_input").prop("readOnly", website_plan == 0).toggleClass("ss_disabled", website_plan == 0);
+
         if(website_plan == 0) {
 
             $(".ss_commercial_switcher").removeClass("gs_mono_switcher_button_on").addClass("ss_disabled");
             $(".ss_commercial_switcher").find(".gs_mono_checkbox").prop("checked",false);
 
-            $(".ss_commercial_switcher.opts_input").attr("readonly", true);
         }
 
         // website plan

@@ -2028,6 +2028,51 @@ textarea.opts_input.ss_textarea_dynamic_height.ss_textarea_active {
 .opts_input:focus {
     border: 1px solid #a435f8 !important;
 }
+/* Aliases instructions share the editor width on desktop and narrow screens. */
+.gsp_aliases_editor {
+    width: 800px;
+    max-width: 100%;
+}
+#dashboard_content .gsp_aliases_editor .opts_input,
+.dashboard_content .gsp_aliases_editor .opts_input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    height: 250px;
+}
+.gsp_aliases_help {
+    margin: 10px 0;
+    color: #50575e;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.gsp_aliases_examples {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    gap: 8px 12px;
+    margin: 12px 0;
+}
+.gsp_aliases_examples dt,
+.gsp_aliases_examples dd {
+    margin: 0;
+}
+.gsp_aliases_examples dt {
+    font-weight: 600;
+}
+.gsp_aliases_help code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+@media (max-width: 480px) {
+    .gsp_aliases_examples {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+    .gsp_aliases_examples dd {
+        margin-bottom: 8px;
+    }
+}
+
 textarea.opts_input {
     padding: 12px !important;
 }
