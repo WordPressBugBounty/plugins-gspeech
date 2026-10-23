@@ -508,7 +508,7 @@ defined('ABSPATH') or die("No direct access");
 						<span class="questions_icon">
 							<img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/info.svg" />
 						</span>
-						<span class="gs_title_vertical"><span class="title_v_subtitle">Voice Panel:</span> Shows voice panel in the players.<br /><br />Allow your users to listen audio in desired voice(differnent male/female voices).<br /><br /><a class="gsp_title_sub_link" href="https://gspeech.io/demos" target="_blank">See live demo</a></span>
+						<span class="gs_title_vertical"><span class="title_v_subtitle">Voice Panel:</span> Shows voice panel in the players.<br /><br />Allow your users to listen audio in desired voice(different male/female voices).<br /><br /><a class="gsp_title_sub_link" href="https://gspeech.io/demos" target="_blank">See live demo</a></span>
 						<div class="ss_locked_icon ss_locked_icon_inner"><img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/lock.svg" /></div>
 					</div>
 
@@ -953,11 +953,11 @@ defined('ABSPATH') or die("No direct access");
 					<li>
 						<span class="title_holder_vertical">
 							<span class="gsp_icon_checked"></span>
-							<span>Vocie Panel</span>
+							<span>Voice Panel</span>
 							<span class="questions_icon">
 								<img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/info.svg" />
 							</span>
-							<span class="gs_title_vertical"><span class="title_v_subtitle">Vocie Panel:</span> Allow your users to listen audio in desired voice(differnent male/female voices).<span class="gsp_title_sub_code">Shows a voice selector icon in the players, to choose the voice.</span></span>
+							<span class="gs_title_vertical"><span class="title_v_subtitle">Voice Panel:</span> Allow your users to listen audio in desired voice(different male/female voices).<span class="gsp_title_sub_code">Shows a voice selector icon in the players, to choose the voice.</span></span>
 						</span>
 					</li>
 					<li>

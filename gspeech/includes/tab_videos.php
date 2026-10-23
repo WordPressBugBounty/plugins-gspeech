@@ -262,7 +262,7 @@ defined('ABSPATH') or die("No direct access");
 						<span class="gsp_info_sep"></span>
 						<span class="gsp_link_info">Listen audio in desired voice.</span>
 						<span class="questions_icon"><img src="<?php echo plugin_dir_url( __FILE__ ); ?>/images/svg/info.svg" /></span>
-						<span class="gs_title_vertical"><span class="title_v_subtitle">Vocie Panel:</span> Allow your users to listen audio in desired voice(differnent male/female voices).<span class="gsp_title_sub_code">Shows a voice selector icon in the players, to choose the voice.</span></span>
+						<span class="gs_title_vertical"><span class="title_v_subtitle">Voice Panel:</span> Allow your users to listen audio in desired voice(different male/female voices).<span class="gsp_title_sub_code">Shows a voice selector icon in the players, to choose the voice.</span></span>
 					</li>
 					<li class="gsp_link_list_20 title_holder_vertical">
 						<span class="gsp_list_link_style">
