@@ -217,7 +217,7 @@
 				top: sound_y
 			});
 			$('#sound_container').fadeIn(400);
-			$('#sound_text').html(txt);
+			$('#sound_text').text(txt);
 			thisPage.navigate_tooltip_basic($('#sexy_tooltip'), sound_x, sound_y);
 		};
 
@@ -230,7 +230,7 @@
 			var players_count;
 			var htm_cont;
 
-			selected_txt = $('#sound_text').html();
+			selected_txt = $('#sound_text').text();
 			words_array = selected_txt.split(/[^\S]+/);
 
 			for (i = 0; i < words_array.length; i++) {

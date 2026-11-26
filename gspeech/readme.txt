@@ -5,7 +5,7 @@ Tags: accessibility, text to speech, speech, tts, text to audio
 Requires at least: 3.5
 Requires PHP: 7.2
 Tested up to: 7.1
-Stable tag: 3.23.1
+Stable tag: 3.23.2
 Author URI: https://gspeech.io
 License: GPLv3 ONLY
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -414,6 +414,11 @@ No. All required __TTS and translation API keys__ are included in GSpeech commer
 12. Cloud Console – Manage voices, widgets, and audio settings from WordPress Admin.
 
 == Changelog ==
+
+= V 3.23.2 - 26/11/2026 =
+* Security: fixed unsafe output encoding in the Cloud frontend loader.
+* Removed unused referral data from frontend HTML and JavaScript.
+* Security: hardened Legacy selected-text and shortcode selector handling.
 
 = V 3.23.1 - 07/10/2026 =
 * Fixed Aliases and other commercial text fields remaining read-only after switching to an active paid plan.

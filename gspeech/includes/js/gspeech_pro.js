@@ -88,23 +88,38 @@
 		};
 
 		this.createtriggerspeech = function ($elem, speechtimeout, selector, event) {
-			$("" + selector + "").bind(event, function () {
+			var $targets;
+
+			try {
+				$targets = $(document).find(selector);
+			}
+			catch (e) {
+				return;
+			}
+
+			$targets.bind(event, function () {
 				var $active_elem = $(this);
-				var new_htm = $active_elem.html().replace(/<\/?[^>]+>/gi, '');
-				var new_val = $active_elem.val().replace(/<\/?[^>]+>/gi, '');
+				var new_htm = $active_elem.text();
+				var new_val = $active_elem.val();
 				var htm;
+
+				if (typeof new_val != 'string') {
+					new_val = '';
+				}
+
+				new_val = new_val.replace(/<\/?[^>]+>/gi, '');
 
 				thisPage.stop_all_speakers_pro($('.sound_container_pro'));
 				thisPage.clearAllPlayers();
 
-				htm = $elem.children('.sound_text_pro').html();
+				htm = $elem.children('.sound_text_pro').text();
 				if (htm == 'gspeech_html' || $elem.children('.sound_text_pro').attr("htm") == 'gspeech_html') {
 					$elem.children('.sound_text_pro').attr("htm", "gspeech_html");
-					$elem.children('.sound_text_pro').html(new_htm);
+					$elem.children('.sound_text_pro').text(new_htm);
 				}
 				else if (htm == 'gspeech_value' || $elem.children('.sound_text_pro').attr("htm") == 'gspeech_value') {
 					$elem.children('.sound_text_pro').attr("htm", "gspeech_value");
-					$elem.children('.sound_text_pro').html(new_val);
+					$elem.children('.sound_text_pro').text(new_val);
 				}
 				setTimeout(function () {
 					thisPage.make_speeching($elem);
@@ -128,7 +143,7 @@
 		};
 
 		this.make_speeching = function ($elem) {
-			var sel_txt = $elem.children('.sound_text_pro').html();
+			var sel_txt = $elem.children('.sound_text_pro').text();
 			var $selection;
 			var lang;
 			var roll;
@@ -265,7 +280,7 @@
 			var players_count;
 			var htm_cont;
 
-			selected_txt = $txt_element.html();
+			selected_txt = $txt_element.text();
 			words_array = selected_txt.split(/[^\S]+/);
 
 			for (i = 0; i < words_array.length; i++) {

@@ -588,9 +588,8 @@ class GSpeech_Front {
 		$reload_session = self::$reload_session;
 		$gtranslate_wrapper_selector = self::$gtranslate_wrapper_selector;
 		$version_index_1 = self::$version_index_1;
-		$referer = isset($_SERVER['HTTP_REFERER']) ? $_SERVER['HTTP_REFERER'] : '';
 
-		echo '<div id="gsp_data_html" data-g_version="'.esc_attr($plugin_version).'" data-w_id="'.esc_attr($widget_id).'" data-s_enc="" data-h_enc="" data-hh_enc="" data-lazy_load="'.esc_attr($lazy_load).'" data-reload_session="'.esc_attr($reload_session).'" data-gt-w="'.esc_attr($gtranslate_wrapper_selector).'" data-vv_index="'.esc_attr($version_index_1).'" data-ref="'.esc_attr($referer).'"></div>' . "\n";
+		echo '<div id="gsp_data_html" data-g_version="'.esc_attr($plugin_version).'" data-w_id="'.esc_attr($widget_id).'" data-s_enc="" data-h_enc="" data-hh_enc="" data-lazy_load="'.esc_attr($lazy_load).'" data-reload_session="'.esc_attr($reload_session).'" data-gt-w="'.esc_attr($gtranslate_wrapper_selector).'" data-vv_index="'.esc_attr($version_index_1).'"></div>' . "\n";
 	}
 
 	public static function print_legacy_footer() {
@@ -795,7 +794,6 @@ class GSpeech_Front {
         }
         else if($gsp_widget_id != "") {
 
-        	$referer = isset($_SERVER["HTTP_REFERER"]) ? $_SERVER["HTTP_REFERER"] : '';
         	$ajax_nonce = wp_create_nonce('wpgsp_ajax_nonce_value_1');
 
 			wp_enqueue_script('jquery');
@@ -808,7 +806,21 @@ class GSpeech_Front {
 				true
 			);
 
-			$inline_script="!function(){var d=document,e=d.getElementById('gsp_data_html');if(!e){e=d.createElement('div'),e.id='gsp_data_html',e.setAttribute('data-g_version','{$plugin_version}'),e.setAttribute('data-w_id','{$gsp_widget_id}'),e.setAttribute('data-lazy_load','{$lazy_load}'),e.setAttribute('data-reload_session','{$reload_session}'),e.setAttribute('data-gt-w','{$gtranslate_wrapper_selector}'),e.setAttribute('data-vv_index','{$version_index_1}'),e.setAttribute('data-ref',encodeURI('{$referer}')),e.setAttribute('data-s_enc',''),e.setAttribute('data-h_enc',''),e.setAttribute('data-hh_enc',''),(d.body||d.documentElement).appendChild(e)}}();";
+            $attributes = array(
+                'data-g_version' => (string) $plugin_version,
+                'data-w_id' => (string) $gsp_widget_id,
+                'data-lazy_load' => (string) $lazy_load,
+                'data-reload_session' => (string) $reload_session,
+                'data-gt-w' => (string) $gtranslate_wrapper_selector,
+                'data-vv_index' => (string) $version_index_1,
+                'data-s_enc' => '',
+                'data-h_enc' => '',
+                'data-hh_enc' => '',
+            );
+            $attributes_json = wp_json_encode($attributes, JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT);
+
+            // Keep visitor-specific referral data out of cacheable page HTML.
+            $inline_script = "!function(a){var d=document,e=d.getElementById('gsp_data_html');if(!e){e=d.createElement('div');e.id='gsp_data_html';Object.keys(a).forEach(function(k){e.setAttribute(k,a[k])});(d.body||d.documentElement).appendChild(e)}}(" . $attributes_json . ");";
 
 			wp_add_inline_script('wpgs-script776', $inline_script);
 
